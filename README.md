@@ -1,6 +1,6 @@
-# Estimation of Zero-exposure Proportions in Left-Censored Data
+# Estimation of Zero-inflation Proportions in Left-Censored Data
 
-This repository provides an R implementation of a maximum likelihood-based method for estimating the zero-exposure proportion (ZEP) in left-censored data with single detection limit (SDL) or multiple detection limits (MDLs).
+This repository provides an R implementation of a maximum likelihood-based method for estimating the zero-inflation proportion (ZIP) in left-censored data with single detection limit (SDL) or multiple detection limits (MDLs).
 
 ## File Description
 
